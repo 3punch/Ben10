@@ -1,0 +1,13 @@
+{
+  "region_id": "times-square-sample-v1",
+  "description": "Offline verified fixture: 10 real NYC buildings and 19 real CSCL street segments. Intentionally incomplete; not a finished Times Square reproduction.",
+  "complete_official_extract": false,
+  "origin": {"latitude": 40.758, "longitude": -73.985, "rotation_degrees": 29.0},
+  "region_size_m": 440,
+  "tile_size_m": 220,
+  "load_radius_m": 650,
+  "collider_radius_m": 500,
+  "lod0_distance_m": 240,
+  "far_distance_m": 1100,
+  "missing_height_fallback_feet": 20
+}

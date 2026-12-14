@@ -1,0 +1,15 @@
+{
+  "region_id": "manhattan-v1",
+  "description": "Unexecuted experimental Manhattan-bbox preset; not a complete Manhattan island import. Includes peripheral borough/water geometry and requires coastline/DEM filtering before release.",
+  "complete_official_extract": false,
+  "borough_code": 1,
+  "origin": {"latitude": 40.7831, "longitude": -73.9712, "rotation_degrees": 29.0},
+  "region_size_m": 22000,
+  "tile_size_m": 250,
+  "load_radius_m": 900,
+  "collider_radius_m": 600,
+  "lod0_distance_m": 400,
+  "far_distance_m": 1700,
+  "missing_height_fallback_feet": 20,
+  "cache_dir": "data/nyc/cache"
+}

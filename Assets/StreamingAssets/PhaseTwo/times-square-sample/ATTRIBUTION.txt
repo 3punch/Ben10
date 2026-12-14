@@ -1,0 +1,5 @@
+NYC Office of Technology and Innovation (OTI), NYC Open Data
+Building Footprints: https://data.cityofnewyork.us/d/5zhs-2jue
+Centerline (CSCL): https://data.cityofnewyork.us/d/inkn-q76z
+Terms: https://opendata.cityofnewyork.us/overview/#termsofuse
+Heights/widths converted from US feet using 0.3048; geometry uses a local metric tangent frame.

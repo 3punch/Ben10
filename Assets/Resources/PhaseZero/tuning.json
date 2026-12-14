@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "player": {
+    "maxHealth": 100.0,
+    "benMoveSpeed": 6.5,
+    "benSprintSpeed": 10.0,
+    "alienMoveSpeed": 7.2,
+    "flightSpeed": 11.5,
+    "flightBoostSpeed": 18.0,
+    "flightVerticalSpeed": 8.0,
+    "jumpSpeed": 8.5,
+    "gravity": 24.0,
+    "meleeDamage": 34.0,
+    "meleeRange": 2.6,
+    "meleeCooldown": 0.48,
+    "maxFlightHeight": 140.0
+  },
+  "omnitrix": {
+    "maxCharge": 100.0,
+    "initialCharge": 100.0,
+    "transformCost": 8.0,
+    "alienDrainPerSecond": 0.75,
+    "benRechargePerSecond": 18.0,
+    "transformCooldown": 1.25,
+    "revertCooldown": 2.0,
+    "depletedCooldown": 3.0,
+    "transformLockSeconds": 0.35
+  },
+  "chromastone": {
+    "beamDps": 38.0,
+    "beamRange": 55.0,
+    "beamDrainPerSecond": 9.0,
+    "shieldDrainPerSecond": 3.0,
+    "flightDrainPerSecond": 1.5,
+    "energyDamageMultiplier": 0.15,
+    "physicalShieldMultiplier": 0.45,
+    "absorbedChargeScale": 0.65
+  },
+  "dnaAlien": {
+    "maxHealth": 85.0,
+    "moveSpeed": 4.2,
+    "aggroRange": 30.0,
+    "meleeRange": 2.25,
+    "meleeDamage": 9.0,
+    "meleeCooldown": 1.55,
+    "spitRange": 22.0,
+    "spitDamage": 8.0,
+    "spitSpeed": 17.0,
+    "spitCooldown": 2.8,
+    "attackWindup": 0.45
+  },
+  "mission": {
+    "enemyCount": 3,
+    "beaconRadius": 6.0,
+    "beaconHoldSeconds": 1.6,
+    "boundaryHalfSize": 244.0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "region_id": "times-square-v1",
+  "description": "Complete official NYC OTI building/street intersect extract for a 900 m square around Times Square; clipped at region boundary.",
+  "complete_official_extract": true,
+  "origin": {"latitude": 40.758, "longitude": -73.9855, "rotation_degrees": 29.0},
+  "region_size_m": 900,
+  "tile_size_m": 250,
+  "load_radius_m": 850,
+  "collider_radius_m": 550,
+  "lod0_distance_m": 380,
+  "far_distance_m": 1550,
+  "missing_height_fallback_feet": 20,
+  "cache_dir": "data/nyc/cache"
+}
