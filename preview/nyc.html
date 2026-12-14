@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#06110e" />
+  <title>Ben 10 — Phase Two NYC Data Explorer</title>
+  <link rel="stylesheet" href="/src/nyc.css" />
+</head>
+<body>
+  <canvas id="nyc-canvas" aria-label="نمای سه‌بعدی داده‌های واقعی نیویورک"></canvas>
+  <div id="labels" aria-hidden="true"></div>
+
+  <header class="topbar glass">
+    <div class="brand"><span class="omni">10</span><div><b>BEN 10 // NYC DATA EXPLORER</b><small>فاز ۲ · pipeline آزمایشی دادهٔ واقعی منهتن</small></div></div>
+    <nav>
+      <button id="street-view" type="button">نمای خیابان</button>
+      <button id="overview" type="button">نمای هوایی</button>
+      <a href="./index.html">گیم‌پلی فاز صفر ↗</a>
+    </nav>
+  </header>
+
+  <aside class="inspector glass">
+    <div class="kicker">NYC OPEN DATA // VERIFIED PAYLOAD</div>
+    <h1 id="region-name">Times Square Sample</h1>
+    <p id="region-description">در حال خواندن manifest…</p>
+    <div class="warning">این نمونهٔ ۱۰ ساختمانی برای تست pipeline است، نه مدل کامل تایمز اسکوئر. بام‌ها LOD1 تخت‌اند و صفحهٔ خیابان تا اتصال DEM تخت است.</div>
+    <dl class="metrics">
+      <div><dt>ساختمان رسمی</dt><dd id="building-count">—</dd></div>
+      <div><dt>سگمنت خیابان</dt><dd id="street-count">—</dd></div>
+      <div><dt>Tileهای بارگذاری‌شده</dt><dd id="tile-count" dir="ltr">—</dd></div>
+      <div><dt>مثلث‌های نمایشی</dt><dd id="triangle-count" dir="ltr">—</dd></div>
+      <div><dt>FPS / حالت</dt><dd id="fps" dir="ltr">—</dd></div>
+    </dl>
+    <div class="control-row">
+      <label for="lod-mode">سطح جزئیات</label>
+      <select id="lod-mode" dir="ltr"><option value="auto">AUTO LOD</option><option value="0">LOD0 ONLY</option><option value="1">LOD1 ONLY</option></select>
+    </div>
+    <label class="check"><input id="wireframe" type="checkbox" /> نمایش Wireframe</label>
+    <label class="check"><input id="show-labels" type="checkbox" checked /> برچسب DOITT_ID و ارتفاع</label>
+    <button id="building-register" class="wide" type="button">فهرست ساختمان‌های رسمی</button>
+    <div class="selection" id="selection">روی یک tile کلیک کنید تا شناسه‌های داخل آن را ببینید.</div>
+  </aside>
+
+  <section id="register-panel" class="register glass hidden">
+    <div class="register-head"><b>BUILDING FOOTPRINTS · 5zhs-2jue</b><button id="close-register" aria-label="بستن">×</button></div>
+    <div class="register-columns" dir="ltr"><span>DOITT / BIN</span><span>ROOF AGL</span></div>
+    <div id="register-list"></div>
+  </section>
+
+  <footer class="bottom glass">
+    <span><kbd>Drag</kbd> چرخش · <kbd>WASD</kbd> پرواز · <kbd>Space / C</kbd> بالا / پایین · <kbd>Shift</kbd> شتاب · <kbd>Wheel</kbd> حرکت جلو/عقب</span>
+    <span class="attribution">Data: NYC OTI · Building Footprints <b>5zhs-2jue</b> · Centerline <b>inkn-q76z</b></span>
+  </footer>
+
+  <div id="loading" class="loading">
+    <div class="loader-card glass"><span class="pulse"></span><b>در حال اعتبارسنجی دادهٔ رسمی NYC</b><p id="load-detail">manifest + SHA-256 + CRC32</p></div>
+  </div>
+  <script type="module" src="/src/nyc.js"></script>
+</body>
+</html>

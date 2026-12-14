@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "fixture_purpose": "Small deterministic offline compiler/test fixture; not a complete Times Square or Manhattan extract.",
+  "retrieved_date": "2026-12-12",
+  "provider": "NYC Office of Technology and Innovation (OTI) via NYC Open Data",
+  "sources": [
+    {
+      "file": "times_square_buildings.geojson",
+      "sha256": "8a66f043fe35ecaa4806627fe22b0111f1f80daa8ebb486104135800fd526ccb",
+      "dataset": "Building Footprints",
+      "id": "5zhs-2jue",
+      "url": "https://data.cityofnewyork.us/City-Government/Building-Footprints/5zhs-2jue",
+      "api": "https://data.cityofnewyork.us/resource/5zhs-2jue.geojson",
+      "query_bbox": {"south": 40.757, "west": -73.987, "north": 40.759, "east": -73.983},
+      "selection": "First 10 intersecting records ordered by doitt_id",
+      "feature_count": 10,
+      "units": {"coordinates": "OGC:CRS84 degrees", "ground_elevation": "US feet NAVD88", "height_roof": "US feet above ground"}
+    },
+    {
+      "file": "times_square_streets.geojson",
+      "sha256": "5a565f49c7e7c794df78d9899b533364e23d5c99a9977d247087e135c3e098d6",
+      "dataset": "Centerline (CSCL)",
+      "id": "inkn-q76z",
+      "url": "https://data.cityofnewyork.us/City-Government/Centerline/inkn-q76z",
+      "api": "https://data.cityofnewyork.us/resource/inkn-q76z.geojson",
+      "query_bbox": {"south": 40.757, "west": -73.987, "north": 40.759, "east": -73.983},
+      "selection": "All 19 intersecting records returned by the query ordered by physicalid",
+      "feature_count": 19,
+      "units": {"coordinates": "OGC:CRS84 degrees", "streetwidth": "US feet"}
+    }
+  ],
+  "terms": "https://opendata.cityofnewyork.us/overview/#termsofuse",
+  "attribution": "Building footprints and street centerlines: NYC Office of Technology and Innovation (OTI), NYC Open Data.",
+  "notes": [
+    "Records retain their official stable identifiers (DOITT_ID and PHYSICALID).",
+    "Broadway records have rw_type=6, trafdir=NV and null width (pedestrian/non-vehicular); compiler applies an explicit documented fallback width.",
+    "Web-Mercator SHAPE_AREA/SHAPE_LENGTH fields are deliberately excluded from metric calculations.",
+    "The full reproducible query is implemented in tools/phase2/download_nyc.py."
+  ]
+}

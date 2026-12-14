@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "pack_id": "replace-local-ben10-v1",
+  "noncommercial_project": true,
+  "characters": [
+    {
+      "id": "ben",
+      "active": false,
+      "source": {
+        "file": "rigs/ben.fbx",
+        "sha256": "REPLACE_WITH_64_HEX_SHA256",
+        "audit": "audits/rigs/ben.fbx.audit.json"
+      },
+      "rights": {
+        "title": "REPLACE — approved Ben-compatible original/licensed rig",
+        "author": "REPLACE",
+        "source_url": "https://example.com/replace-with-real-asset-page",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "download_date": "2026-12-12",
+        "reviewed_by": "REPLACE_WITH_YOUR_NAME",
+        "reviewed_date": "2026-12-12",
+        "status": "pending",
+        "packaged_game_use_allowed": true,
+        "modification_allowed": true,
+        "raw_redistribution_allowed": false,
+        "contains_actor_likeness": false,
+        "ip_risk_acknowledged": true,
+        "attribution": "REPLACE WITH EXACT REQUIRED CREDIT",
+        "modifications": "Retopology/UV/material cleanup as applicable, Humanoid bone map, uniform metric scale and URP conversion.",
+        "third_party_notices": "None, or list every notice from the downloaded archive."
+      },
+      "animation_set": "humanoid-shared",
+      "target_height_m": 1.9,
+      "height_tolerance_m": 0.25,
+      "max_texture_dimension": 2048,
+      "procedural_omnitrix": true,
+      "budgets": {
+        "max_triangles": 45000,
+        "max_bones": 90,
+        "max_materials": 8,
+        "max_skinned_meshes": 4,
+        "max_texture_bytes": 33554432
+      },
+      "bone_map": {},
+      "sockets": {
+        "muzzle": { "explicit_name": "SOCKET_Muzzle", "bone": "RightHand", "position": [0.0, -0.08, 0.1], "euler": [0.0, 0.0, 0.0] },
+        "chest": { "explicit_name": "SOCKET_Chest", "bone": "Chest", "position": [0.0, 0.0, 0.18], "euler": [0.0, 0.0, 0.0] },
+        "omnitrix": { "explicit_name": "SOCKET_Omnitrix", "bone": "LeftLowerArm", "position": [0.0, -0.18, 0.0], "euler": [0.0, 0.0, 90.0] }
+      },
+      "materials": [
+        { "match": "Hair", "alpha_mode": "clip", "cutoff": 0.35, "double_sided": true },
+        { "match": "Jacket", "alpha_mode": "opaque", "smoothness": 0.38 }
+      ]
+    },
+    {
+      "id": "chromastone",
+      "active": false,
+      "source": {
+        "file": "rigs/chromastone.fbx",
+        "sha256": "REPLACE_WITH_64_HEX_SHA256",
+        "audit": "audits/rigs/chromastone.fbx.audit.json"
+      },
+      "rights": {
+        "title": "REPLACE — approved Chromastone rig",
+        "author": "REPLACE",
+        "source_url": "https://example.com/replace-with-real-asset-page",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "download_date": "2026-12-12",
+        "reviewed_by": "REPLACE_WITH_YOUR_NAME",
+        "reviewed_date": "2026-12-12",
+        "status": "pending",
+        "packaged_game_use_allowed": true,
+        "modification_allowed": true,
+        "raw_redistribution_allowed": false,
+        "contains_actor_likeness": false,
+        "ip_risk_acknowledged": true,
+        "attribution": "REPLACE WITH EXACT REQUIRED CREDIT",
+        "modifications": "Crystal material/UV cleanup, Humanoid map, metric normalization and URP conversion.",
+        "third_party_notices": "REPLACE"
+      },
+      "animation_set": "humanoid-shared",
+      "target_height_m": 2.25,
+      "height_tolerance_m": 0.35,
+      "procedural_omnitrix": true,
+      "budgets": { "max_triangles": 45000, "max_bones": 96, "max_materials": 8, "max_skinned_meshes": 4, "max_texture_bytes": 33554432 },
+      "bone_map": {},
+      "sockets": {
+        "muzzle": { "explicit_name": "SOCKET_Muzzle", "bone": "RightHand", "position": [0.0, -0.08, 0.12], "euler": [0.0, 0.0, 0.0] },
+        "chest": { "explicit_name": "SOCKET_Chest", "bone": "Chest", "position": [0.0, 0.0, 0.22], "euler": [0.0, 0.0, 0.0] },
+        "omnitrix": { "explicit_name": "SOCKET_Omnitrix", "bone": "Chest", "position": [0.0, 0.0, 0.24], "euler": [90.0, 0.0, 0.0] }
+      },
+      "materials": [
+        { "match": "Crystal", "alpha_mode": "opaque", "metallic": 0.35, "smoothness": 0.86, "emission_strength": 1.2 }
+      ]
+    },
+    {
+      "id": "dnalien",
+      "active": false,
+      "source": {
+        "file": "rigs/dnalien.fbx",
+        "sha256": "REPLACE_WITH_64_HEX_SHA256",
+        "audit": "audits/rigs/dnalien.fbx.audit.json"
+      },
+      "rights": {
+        "title": "REPLACE — approved DNAlien rig",
+        "author": "REPLACE",
+        "source_url": "https://example.com/replace-with-real-asset-page",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "download_date": "2026-12-12",
+        "reviewed_by": "REPLACE_WITH_YOUR_NAME",
+        "reviewed_date": "2026-12-12",
+        "status": "pending",
+        "packaged_game_use_allowed": true,
+        "modification_allowed": true,
+        "raw_redistribution_allowed": false,
+        "contains_actor_likeness": false,
+        "ip_risk_acknowledged": true,
+        "attribution": "REPLACE WITH EXACT REQUIRED CREDIT",
+        "modifications": "Humanoid core map, tentacle bones/sockets, metric scale and URP conversion.",
+        "third_party_notices": "REPLACE"
+      },
+      "animation_set": "humanoid-shared",
+      "target_height_m": 1.9,
+      "height_tolerance_m": 0.3,
+      "procedural_omnitrix": false,
+      "budgets": { "max_triangles": 35000, "max_bones": 110, "max_materials": 8, "max_skinned_meshes": 4, "max_texture_bytes": 33554432 },
+      "bone_map": {},
+      "sockets": {
+        "muzzle": { "explicit_name": "SOCKET_Muzzle", "bone": "Head", "position": [0.0, -0.14, 0.46], "euler": [0.0, 0.0, 0.0] },
+        "chest": { "explicit_name": "SOCKET_Chest", "bone": "Chest", "position": [0.0, 0.0, 0.2], "euler": [0.0, 0.0, 0.0] },
+        "omnitrix": { "explicit_name": "SOCKET_Omnitrix", "bone": "Chest", "position": [0.0, 0.0, 0.0], "euler": [0.0, 0.0, 0.0] }
+      },
+      "materials": []
+    }
+  ],
+  "animation_sets": [
+    {
+      "id": "humanoid-shared",
+      "avatar_rig": "ben",
+      "rights": {
+        "title": "REPLACE — approved shared Humanoid animation library",
+        "author": "REPLACE",
+        "source_url": "https://example.com/replace-with-animation-source",
+        "license": "Mixamo-EULA",
+        "license_url": "https://helpx.adobe.com/creative-cloud/faq/mixamo.html",
+        "download_date": "2026-12-12",
+        "reviewed_by": "REPLACE_WITH_YOUR_NAME",
+        "reviewed_date": "2026-12-12",
+        "status": "pending",
+        "packaged_game_use_allowed": true,
+        "modification_allowed": true,
+        "raw_redistribution_allowed": false,
+        "contains_actor_likeness": false,
+        "ip_risk_acknowledged": true,
+        "attribution": "Adobe Mixamo (or exact source-required notice)",
+        "modifications": "Sliced authored in-place gameplay clips, loop markers and release timing metadata; runtime root motion is disabled and CharacterController remains authoritative.",
+        "third_party_notices": "Raw Mixamo FBX files are not redistributed."
+      },
+      "clips": {
+        "idle": { "file": "animations/humanoid.fbx", "sha256": "REPLACE_WITH_64_HEX_SHA256", "audit": "audits/animations/humanoid.fbx.audit.json", "take": "Library", "frames": [1, 31], "loop": true },
+        "walk": { "file": "animations/humanoid.fbx", "sha256": "REPLACE_WITH_64_HEX_SHA256", "audit": "audits/animations/humanoid.fbx.audit.json", "take": "Library", "frames": [33, 73], "loop": true },
+        "run": { "file": "animations/humanoid.fbx", "sha256": "REPLACE_WITH_64_HEX_SHA256", "audit": "audits/animations/humanoid.fbx.audit.json", "take": "Library", "frames": [75, 107], "loop": true },
+        "jump": { "file": "animations/humanoid.fbx", "sha256": "REPLACE_WITH_64_HEX_SHA256", "audit": "audits/animations/humanoid.fbx.audit.json", "take": "Library", "frames": [109, 129], "loop": false },
+        "fall": { "file": "animations/humanoid.fbx", "sha256": "REPLACE_WITH_64_HEX_SHA256", "audit": "audits/animations/humanoid.fbx.audit.json", "take": "Library", "frames": [131, 151], "loop": true },
+        "flight": { "file": "animations/humanoid.fbx", "sha256": "REPLACE_WITH_64_HEX_SHA256", "audit": "audits/animations/humanoid.fbx.audit.json", "take": "Library", "frames": [153, 193], "loop": true },
+        "melee": { "file": "animations/humanoid.fbx", "sha256": "REPLACE_WITH_64_HEX_SHA256", "audit": "audits/animations/humanoid.fbx.audit.json", "take": "Library", "frames": [195, 215], "loop": false, "release_time": 0.25 },
+        "beam": { "file": "animations/humanoid.fbx", "sha256": "REPLACE_WITH_64_HEX_SHA256", "audit": "audits/animations/humanoid.fbx.audit.json", "take": "Library", "frames": [217, 257], "loop": true },
+        "shield": { "file": "animations/humanoid.fbx", "sha256": "REPLACE_WITH_64_HEX_SHA256", "audit": "audits/animations/humanoid.fbx.audit.json", "take": "Library", "frames": [259, 299], "loop": true },
+        "spit": { "file": "animations/humanoid.fbx", "sha256": "REPLACE_WITH_64_HEX_SHA256", "audit": "audits/animations/humanoid.fbx.audit.json", "take": "Library", "frames": [301, 321], "loop": false, "release_time": 0.45 },
+        "hit": { "file": "animations/humanoid.fbx", "sha256": "REPLACE_WITH_64_HEX_SHA256", "audit": "audits/animations/humanoid.fbx.audit.json", "take": "Library", "frames": [323, 335], "loop": false },
+        "death": { "file": "animations/humanoid.fbx", "sha256": "REPLACE_WITH_64_HEX_SHA256", "audit": "audits/animations/humanoid.fbx.audit.json", "take": "Library", "frames": [337, 377], "loop": false }
+      }
+    }
+  ]
+}

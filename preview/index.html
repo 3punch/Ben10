@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07110f" />
+  <title>Ben 10 — Phase Zero Preview</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="game-root">
+    <canvas id="game-canvas" aria-label="پیش‌نمایش سه‌بعدی بازی"></canvas>
+    <div id="damage-flash"></div>
+
+    <section id="player-panel" class="glass hud-panel">
+      <div class="panel-accent"></div>
+      <div id="form-name" class="form-name">BEN TENNYSON</div>
+      <div class="meter-label"><span>سلامتی</span><span id="health-value">۱۰۰ / ۱۰۰</span></div>
+      <div class="meter health"><div id="health-fill"></div></div>
+      <div class="meter-label charge-label"><span>شارژ آلتیماتریکس</span><span id="charge-value">۱۰۰٪</span></div>
+      <div class="meter charge"><div id="charge-fill"></div></div>
+      <div id="transform-status" class="microcopy">[1] بن &nbsp; [2 / Q] کروماستون</div>
+    </section>
+
+    <section id="objective-panel" class="glass">
+      <div id="objective-kicker">منهتن // فاز صفر</div>
+      <div id="objective-text">سیگنال میدان تایمز — آماده</div>
+    </section>
+
+    <div id="crosshair" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+    <div id="hit-marker" aria-hidden="true">×</div>
+    <div id="toast" role="status"></div>
+
+    <section id="prompt-wrap">
+      <div id="prompt" class="glass hidden"></div>
+      <div id="absorb-meter" class="meter hidden"><div id="absorb-fill"></div></div>
+    </section>
+
+    <section id="ability-panel" class="glass hud-panel"></section>
+
+    <section id="help-panel" class="glass hud-panel">
+      <div><kbd>WASD</kbd> حرکت &nbsp; <kbd>Mouse</kbd> دوربین &nbsp; <kbd>Space</kbd> پرش / صعود</div>
+      <div><kbd>Shift</kbd> شتاب &nbsp; <kbd>F</kbd> پرواز &nbsp; <kbd>Ctrl/C</kbd> فرود</div>
+      <div><kbd>LMB</kbd> مشت / پرتو &nbsp; <kbd>RMB</kbd> سپر جاذب &nbsp; <kbd>E</kbd> جذب Beacon</div>
+      <div><kbd>Q / Tab / 1 / 2</kbd> تبدیل &nbsp; <kbd>Esc</kbd> توقف</div>
+      <div class="microcopy">F1 راهنما &nbsp; F3 آمار &nbsp; F11 تمام‌صفحه &nbsp; R تلاش دوباره</div>
+    </section>
+
+    <section id="stats-panel" class="glass hidden" dir="ltr"></section>
+    <div id="enemy-bars"></div>
+    <div id="beacon-marker"><span></span><b>BEACON</b></div>
+
+    <div id="ready-modal" class="modal-backdrop">
+      <main class="modal glass">
+        <div class="modal-accent"></div>
+        <div class="eyebrow">ULTIMATE ALIEN // FAN PROTOTYPE</div>
+        <h1>BEN <em>10</em></h1>
+        <h2>سیگنال میدان تایمز</h2>
+        <p>یک Beacon هایبرید، دسته‌ای از DNAlienها را به منهتن آورده است. با بن بجنگ، به Chromastone تبدیل شو، پرتابه‌های انرژی را با سپر جذب کن و سیگنال را خاموش کن.</p>
+        <div class="feature-row" dir="ltr">
+          <span>500 × 500 m</span><span>PROCEDURAL</span><span>ZERO ASSET DOWNLOAD</span>
+        </div>
+        <button id="start-button" class="primary" disabled>در حال ساخت شهر…</button>
+        <div id="load-error" class="error hidden"></div>
+        <small>پیش‌نمایش آزمایشی WebGL برای تست گیم‌پلی — پروژهٔ اصلی Unity 6.3 URP است.</small>
+        <a class="phase2-link" href="./nyc.html">آزمایش فاز ۲: مشاهدهٔ footprint و خیابان‌های واقعی NYC ←</a>
+      </main>
+    </div>
+
+    <div id="pause-modal" class="modal-backdrop hidden">
+      <main class="modal glass compact">
+        <div class="modal-accent"></div>
+        <h2>بازی متوقف شد</h2>
+        <p>سپر Chromastone پرتابه‌های سبز DNAlien را جذب می‌کند و بخشی از انرژی را به Omnitrix برمی‌گرداند.</p>
+        <label class="setting">بلندی صدا <input id="volume" type="range" min="0" max="1" step="0.01" value="0.65" /></label>
+        <label class="setting">کیفیت پیش‌نمایش
+          <select id="quality">
+            <option value="low">سبک — بدون Bloom</option>
+            <option value="medium">متوسط — ۱×</option>
+            <option value="high" selected>بالا — تا ۱٫۵×</option>
+          </select>
+        </label>
+        <button id="resume-button" class="primary">ادامه بازی</button>
+        <button id="restart-pause-button" class="secondary">شروع دوبارهٔ مأموریت</button>
+      </main>
+    </div>
+
+    <div id="end-modal" class="modal-backdrop hidden">
+      <main class="modal glass compact">
+        <div class="modal-accent"></div>
+        <h2 id="end-title">مأموریت کامل شد</h2>
+        <div id="end-body"></div>
+        <button id="retry-button" class="primary">بازی دوباره [R]</button>
+        <small>نکته: هنگام دیدن لکهٔ سبز دهان DNAlien، سپر را نگه دار.</small>
+      </main>
+    </div>
+
+    <div id="rotate-notice" class="glass">برای این پیش‌نمایش از صفحه‌کلید و ماوس استفاده کن.</div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
